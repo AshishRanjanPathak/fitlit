@@ -1,0 +1,24 @@
+# Dependencies
+/node_modules
+
+# Build artifacts
+/build
+
+# Environment variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# IDE-specific
+.idea
+.vscode
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Project IDX
+.idx/
